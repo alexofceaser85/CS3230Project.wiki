@@ -1,0 +1,1 @@
+This is a healthcare system designed for use within a clinic by doctors, nurses, administrators, and patients. The system manages appointments, lab tests, and diagnoses. The system is designed by Alex DeCesare (adecesa1@my.westga.edu) and Kenneth Mitchell (ENTER YOUR EMAIL HERE)
